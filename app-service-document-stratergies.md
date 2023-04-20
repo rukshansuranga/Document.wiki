@@ -2,7 +2,7 @@
 
 Create a project using dotnet cli
 
-compress-archive -Path .\bin\Release\* -DestinationPath release1.zip
+compress-archive -Path .\bin\Release\net6.0\publish\* -DestinationPath release1.zip
 
 az webapp deployment source config-zip --resource-group deployment-demos --name deployment-from-zip-windows --src release1.zip
 
